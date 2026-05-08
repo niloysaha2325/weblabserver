@@ -1,0 +1,275 @@
+Windows PowerShell
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+Install the latest PowerShell for new features and improvements! https://aka.ms/PSWindows
+
+PS C:\WINDOWS\system32> cd ../..
+PS C:\> cd Users\USER\Desktop\
+PS C:\Users\USER\Desktop> ssh -i Weblabserver.pem ubuntu@16.171.1.102
+The authenticity of host '16.171.1.102 (16.171.1.102)' can't be established.
+ED25519 key fingerprint is SHA256:mzDdzX3aAcsGRJRIB+8bxF/4EWmhV8KnMcyolC3cmYk.
+This key is not known by any other names.
+Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
+Warning: Permanently added '16.171.1.102' (ED25519) to the list of known hosts.
+Welcome to Ubuntu 26.04 LTS (GNU/Linux 7.0.0-1004-aws x86_64)
+
+ * Documentation:  https://docs.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/pro
+
+ System information as of Fri May  8 05:57:51 UTC 2026
+
+  System load:  0.0               Temperature:           -273.1 C
+  Usage of /:   30.5% of 6.61GB   Processes:             118
+  Memory usage: 26%               Users logged in:       0
+  Swap usage:   0%                IPv4 address for ens5: 172.31.39.203
+
+
+Expanded Security Maintenance for Applications is not enabled.
+
+0 updates can be applied immediately.
+
+Enable ESM Apps to receive additional future security updates.
+See https://ubuntu.com/esm or run: sudo pro status
+
+
+The list of available updates is more than a week old.
+To check for new updates run: sudo apt update
+
+Last login: Fri May  8 05:49:42 2026 from 13.48.4.202
+ubuntu@ip-172-31-39-203:~$  sudo apt update && sudo apt install -y traceroute dnsutils curl openssl net-tool nmap
+Get:1 http://eu-north-1.ec2.archive.ubuntu.com/ubuntu resolute InRelease [136 kB]
+Get:2 http://eu-north-1.ec2.archive.ubuntu.com/ubuntu resolute-updates InRelease [136 kB]
+Get:3 http://eu-north-1.ec2.archive.ubuntu.com/ubuntu resolute-backports InRelease [136 kB]
+Get:4 http://security.ubuntu.com/ubuntu resolute-security InRelease [136 kB]
+Get:5 http://eu-north-1.ec2.archive.ubuntu.com/ubuntu resolute/main amd64v3 Packages [1483 kB]
+Get:6 http://eu-north-1.ec2.archive.ubuntu.com/ubuntu resolute/main Translation-en [524 kB]
+Get:7 http://eu-north-1.ec2.archive.ubuntu.com/ubuntu resolute/main amd64 Components [395 kB]
+Get:8 http://eu-north-1.ec2.archive.ubuntu.com/ubuntu resolute/main amd64 c-n-f Metadata [32.4 kB]
+Get:9 http://eu-north-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 Packages [16.3 MB]
+Get:10 http://security.ubuntu.com/ubuntu resolute-security/main amd64v3 Packages [30.1 kB]
+Get:11 http://security.ubuntu.com/ubuntu resolute-security/main Translation-en [15.6 kB]
+Get:12 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Components [792 B]
+Get:13 http://security.ubuntu.com/ubuntu resolute-security/main amd64 c-n-f Metadata [968 B]
+Get:14 http://security.ubuntu.com/ubuntu resolute-security/universe amd64v3 Packages [37.0 kB]
+Get:15 http://security.ubuntu.com/ubuntu resolute-security/universe Translation-en [11.2 kB]
+Get:16 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Components [15.9 kB]
+Get:17 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 c-n-f Metadata [628 B]
+Get:18 http://security.ubuntu.com/ubuntu resolute-security/multiverse amd64 Components [212 B]
+Get:19 http://security.ubuntu.com/ubuntu resolute-security/multiverse amd64 c-n-f Metadata [120 B]
+Get:20 http://eu-north-1.ec2.archive.ubuntu.com/ubuntu resolute/universe Translation-en [6329 kB]
+Get:21 http://eu-north-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64 Components [4556 kB]
+Get:22 http://eu-north-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64 c-n-f Metadata [313 kB]
+Get:23 http://eu-north-1.ec2.archive.ubuntu.com/ubuntu resolute/restricted amd64v3 Packages [152 kB]
+Get:24 http://eu-north-1.ec2.archive.ubuntu.com/ubuntu resolute/restricted amd64 Components [556 B]
+Get:25 http://eu-north-1.ec2.archive.ubuntu.com/ubuntu resolute/multiverse amd64v3 Packages [291 kB]
+Get:26 http://eu-north-1.ec2.archive.ubuntu.com/ubuntu resolute/multiverse Translation-en [127 kB]
+Get:27 http://eu-north-1.ec2.archive.ubuntu.com/ubuntu resolute/multiverse amd64 Components [50.0 kB]
+Get:28 http://eu-north-1.ec2.archive.ubuntu.com/ubuntu resolute/multiverse amd64 c-n-f Metadata [8276 B]
+Get:29 http://eu-north-1.ec2.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 Packages [65.9 kB]
+Get:30 http://eu-north-1.ec2.archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [20.8 kB]
+Get:31 http://eu-north-1.ec2.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Components [792 B]
+Get:32 http://eu-north-1.ec2.archive.ubuntu.com/ubuntu resolute-updates/main amd64 c-n-f Metadata [1132 B]
+Get:33 http://eu-north-1.ec2.archive.ubuntu.com/ubuntu resolute-updates/universe amd64v3 Packages [37.0 kB]
+Get:34 http://eu-north-1.ec2.archive.ubuntu.com/ubuntu resolute-updates/universe Translation-en [11.2 kB]
+Get:35 http://eu-north-1.ec2.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Components [15.9 kB]
+Get:36 http://eu-north-1.ec2.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 c-n-f Metadata [624 B]
+Get:37 http://eu-north-1.ec2.archive.ubuntu.com/ubuntu resolute-updates/restricted amd64v3 Packages [29.4 kB]
+Get:38 http://eu-north-1.ec2.archive.ubuntu.com/ubuntu resolute-updates/restricted Translation-en [6588 B]
+Get:39 http://eu-north-1.ec2.archive.ubuntu.com/ubuntu resolute-updates/multiverse amd64 Components [216 B]
+Get:40 http://eu-north-1.ec2.archive.ubuntu.com/ubuntu resolute-updates/multiverse amd64 c-n-f Metadata [116 B]
+Get:41 http://eu-north-1.ec2.archive.ubuntu.com/ubuntu resolute-backports/main amd64 Components [212 B]
+Get:42 http://eu-north-1.ec2.archive.ubuntu.com/ubuntu resolute-backports/main amd64 c-n-f Metadata [112 B]
+Get:43 http://eu-north-1.ec2.archive.ubuntu.com/ubuntu resolute-backports/universe amd64 Components [216 B]
+Get:44 http://eu-north-1.ec2.archive.ubuntu.com/ubuntu resolute-backports/universe amd64 c-n-f Metadata [116 B]
+Get:45 http://eu-north-1.ec2.archive.ubuntu.com/ubuntu resolute-backports/restricted amd64 Components [216 B]
+Get:46 http://eu-north-1.ec2.archive.ubuntu.com/ubuntu resolute-backports/restricted amd64 c-n-f Metadata [120 B]
+Get:47 http://eu-north-1.ec2.archive.ubuntu.com/ubuntu resolute-backports/multiverse amd64 Components [216 B]
+Get:48 http://eu-north-1.ec2.archive.ubuntu.com/ubuntu resolute-backports/multiverse amd64 c-n-f Metadata [120 B]
+Fetched 31.4 MB in 4s (8130 kB/s)
+26 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Note, selecting 'bind9-dnsutils' instead of 'dnsutils'
+Error: Unable to locate package net-tool
+ubuntu@ip-172-31-39-203:~$ ping -c 5 8.8.8.8
+PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+64 bytes from 8.8.8.8: icmp_seq=1 ttl=119 time=3.82 ms
+64 bytes from 8.8.8.8: icmp_seq=2 ttl=119 time=3.82 ms
+64 bytes from 8.8.8.8: icmp_seq=3 ttl=119 time=3.83 ms
+64 bytes from 8.8.8.8: icmp_seq=4 ttl=119 time=3.83 ms
+64 bytes from 8.8.8.8: icmp_seq=5 ttl=119 time=3.86 ms
+
+--- 8.8.8.8 ping statistics ---
+5 packets transmitted, 5 received, 0% packet loss, time 4006ms
+rtt min/avg/max/mdev = 3.815/3.831/3.857/0.014 ms
+ubuntu@ip-172-31-39-203:~$ ping -c 3 google.com
+PING google.com (142.251.143.142) 56(84) bytes of data.
+64 bytes from trn05s04-in-f14.1e100.net (142.251.143.142): icmp_seq=1 ttl=118 time=3.18 ms
+64 bytes from trn05s04-in-f14.1e100.net (142.251.143.142): icmp_seq=2 ttl=118 time=3.20 ms
+64 bytes from trn05s04-in-f14.1e100.net (142.251.143.142): icmp_seq=3 ttl=118 time=3.21 ms
+
+--- google.com ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2002ms
+rtt min/avg/max/mdev = 3.183/3.198/3.208/0.010 ms
+ubuntu@ip-172-31-39-203:~$ traceroute google.com
+Command 'traceroute' not found, but can be installed with:
+sudo apt install inetutils-traceroute  # version 2:2.7-2ubuntu1, or
+sudo apt install traceroute            # version 1:2.1.6-1build1
+ubuntu@ip-172-31-39-203:~$ traceroute -T -p 443 google.com
+Command 'traceroute' not found, but can be installed with:
+sudo apt install inetutils-traceroute  # version 2:2.7-2ubuntu1, or
+sudo apt install traceroute            # version 1:2.1.6-1build1
+ubuntu@ip-172-31-39-203:~$ nslookup google.com
+Server:         127.0.0.53
+Address:        127.0.0.53#53
+
+Non-authoritative answer:
+Name:   google.com
+Address: 142.251.143.142
+Name:   google.com
+Address: 2a00:1450:400f:807::200e
+
+ubuntu@ip-172-31-39-203:~$ nslookup google.com 1.1.1.1
+Server:         1.1.1.1
+Address:        1.1.1.1#53
+
+Non-authoritative answer:
+Name:   google.com
+Address: 142.251.143.142
+Name:   google.com
+Address: 2a00:1450:400f:807::200e
+
+ubuntu@ip-172-31-39-203:~$ dig google.com
+
+; <<>> DiG 9.20.18-1ubuntu2-Ubuntu <<>> google.com
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 5275
+;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 65494
+;; QUESTION SECTION:
+;google.com.                    IN      A
+
+;; ANSWER SECTION:
+google.com.             77      IN      A       142.251.143.142
+
+;; Query time: 1 msec
+;; SERVER: 127.0.0.53#53(127.0.0.53) (UDP)
+;; WHEN: Fri May 08 06:06:40 UTC 2026
+;; MSG SIZE  rcvd: 55
+
+ubuntu@ip-172-31-39-203:~$ dig google.com @8.8.8.8 +trace
+
+; <<>> DiG 9.20.18-1ubuntu2-Ubuntu <<>> google.com @8.8.8.8 +trace
+;; global options: +cmd
+.                       87203   IN      NS      i.root-servers.net.
+.                       87203   IN      NS      m.root-servers.net.
+.                       87203   IN      NS      h.root-servers.net.
+.                       87203   IN      NS      l.root-servers.net.
+.                       87203   IN      NS      d.root-servers.net.
+.                       87203   IN      NS      b.root-servers.net.
+.                       87203   IN      NS      k.root-servers.net.
+.                       87203   IN      NS      g.root-servers.net.
+.                       87203   IN      NS      c.root-servers.net.
+.                       87203   IN      NS      e.root-servers.net.
+.                       87203   IN      NS      a.root-servers.net.
+.                       87203   IN      NS      f.root-servers.net.
+.                       87203   IN      NS      j.root-servers.net.
+.                       87203   IN      RRSIG   NS 8 0 518400 20260521050000 20260508040000 54393 . uqOHec/i+fwTAyeKz0EXaW7WJnqf08EIzJThNT4it26DyCe/n9ZmqVyC VHF1mUtgLixz0bMRdLp72iOELOsT8bJh7rq1Af82chF0xJexXa1tpnGW ZqTGZidg3yqHL1QUesx3HxRQBjT8z5APyMJOFaCOxQNEi2d7U0bOAyv/ YKxxgNmPbQzrrA2wcjOflGkorAhuzJjI06Ri5YnH2j/u35Zj9zR0kacE SCHt1F1su/4n8Dy+oex/H/VjUTEZzD1SVhNq8A2oxpK/tevsxrNy8BC6 L1ozw1G60fe7YJ6KU/pp8G+gGlm71aZ1sScHI5OpEov7IdrcpDpGk4Aw 3QS4fQ==
+;; Received 525 bytes from 8.8.8.8#53(8.8.8.8) in 14 ms
+
+;; UDP setup with 2001:dc3::35#53(2001:dc3::35) for google.com failed: network unreachable.
+;; no servers could be reached
+;; UDP setup with 2001:dc3::35#53(2001:dc3::35) for google.com failed: network unreachable.
+;; no servers could be reached
+;; UDP setup with 2001:dc3::35#53(2001:dc3::35) for google.com failed: network unreachable.
+com.                    172800  IN      NS      a.gtld-servers.net.
+com.                    172800  IN      NS      b.gtld-servers.net.
+com.                    172800  IN      NS      c.gtld-servers.net.
+com.                    172800  IN      NS      d.gtld-servers.net.
+com.                    172800  IN      NS      e.gtld-servers.net.
+com.                    172800  IN      NS      f.gtld-servers.net.
+com.                    172800  IN      NS      g.gtld-servers.net.
+com.                    172800  IN      NS      h.gtld-servers.net.
+com.                    172800  IN      NS      i.gtld-servers.net.
+com.                    172800  IN      NS      j.gtld-servers.net.
+com.                    172800  IN      NS      k.gtld-servers.net.
+com.                    172800  IN      NS      l.gtld-servers.net.
+com.                    172800  IN      NS      m.gtld-servers.net.
+com.                    86400   IN      DS      19718 13 2 8ACBB0CD28F41250A80A491389424D341522D946B0DA0C0291F2D3D7 71D7805A
+com.                    86400   IN      RRSIG   DS 8 1 86400 20260521050000 20260508040000 54393 . qdAe1I8JMaAQLNPOdTLxjMEfk0Rufvk1unvCNdftJCNBBGNWon5tveor Id6YA4sJZoENJYHOSgsI9op0BCR4Ib+X+GNm4k7bcxCv7vxDIhF2yEDP +xfpQsdtRgvt/Hb5a1g7MPZ/d0TLY7nJerC+7Kasif55tpBqX4V7pAv1 dzYXMuGAmGBFF16XgHlvvr0PgYGnF8ytqeB5+UqtmwgWpJUAtqd+qkOb otWPycPbcZ3vKPY/3sq+fykKMXeQTcCZ15EMadzVaE71U3J+L2kQggGK VRVAbNH6yaCPU+34oFT2ZuT31XYCGS+WtVUnjOOut7ksmRsRa53wYqoI RPkjSw==
+;; Received 1170 bytes from 193.0.14.129#53(k.root-servers.net) in 22 ms
+
+;; UDP setup with 2001:503:eea3::30#53(2001:503:eea3::30) for google.com failed: network unreachable.
+;; UDP setup with 2001:502:8cc::30#53(2001:502:8cc::30) for google.com failed: network unreachable.
+;; UDP setup with 2001:502:7094::30#53(2001:502:7094::30) for google.com failed: network unreachable.
+;; UDP setup with 2001:503:d414::30#53(2001:503:d414::30) for google.com failed: network unreachable.
+;; UDP setup with 2001:500:d937::30#53(2001:500:d937::30) for google.com failed: network unreachable.
+;; UDP setup with 2001:503:231d::2:30#53(2001:503:231d::2:30) for google.com failed: network unreachable.
+google.com.             172800  IN      NS      ns2.google.com.
+google.com.             172800  IN      NS      ns1.google.com.
+google.com.             172800  IN      NS      ns3.google.com.
+google.com.             172800  IN      NS      ns4.google.com.
+CK0POJMG874LJREF7EFN8430QVIT8BSM.com. 900 IN NSEC3 1 1 0 - CK0Q3UDG8CEKKAE7RUKPGCT1DVSSH8LL NS SOA RRSIG DNSKEY NSEC3PARAM
+CK0POJMG874LJREF7EFN8430QVIT8BSM.com. 900 IN RRSIG NSEC3 13 2 900 20260514002630 20260506231630 27677 com. MXHz03st7s1QvOjje4EeDI5PgLO3PUbtJo5k+b14zM81KvrNbeonw9zO BSQOnmVHxK7wIwOnVPQzklhdFTqLag==
+S84BOR4DK28HNHPLC218O483VOOOD5D8.com. 900 IN NSEC3 1 1 0 - S84BR9CIB2A20L3ETR1M2415ENPP99L8 NS DS RRSIG
+S84BOR4DK28HNHPLC218O483VOOOD5D8.com. 900 IN RRSIG NSEC3 13 2 900 20260515012230 20260508001230 27677 com. WXPZu1q/Mys3vNxhQ4Ogeu3LpvqpbMRa4w54cl2u/jjNDGVpsPk74abS pGd1bsh0AyIR0RyGfU4SslKB1kLphA==
+;; Received 644 bytes from 192.26.92.30#53(c.gtld-servers.net) in 22 ms
+
+;; UDP setup with 2001:4860:4802:32::a#53(2001:4860:4802:32::a) for google.com failed: network unreachable.
+google.com.             300     IN      A       142.251.142.238
+;; Received 55 bytes from 216.239.38.10#53(ns4.google.com) in 11 ms
+
+ubuntu@ip-172-31-39-203:~$ nmap -sV localhost
+Command 'nmap' not found, but can be installed with:
+sudo apt install nmap
+ubuntu@ip-172-31-39-203:~$ curl -v https://www.google.com 2>&1 | head -40
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0* Host www.google.com:443 was resolved.
+* IPv6: 2001:4860:4827:7700::, 2001:4860:482b:7700::, 2001:4860:4826:7700::, 2001:4860:482c:7700::, 2001:4860:482a:7700::, 2001:4860:482d:7700::, 2001:4860:4829:7700::, 2001:4860:4828:7700::
+* IPv4: 142.251.154.119, 142.251.155.119, 142.251.151.119, 142.251.152.119, 142.251.156.119, 142.251.150.119, 142.251.157.119, 142.251.153.119
+*   Trying [2001:4860:4827:7700::]:443...
+* Immediate connect fail for 2001:4860:4827:7700::: Network is unreachable
+*   Trying 142.251.154.119:443...
+* ALPN: curl offers h2,http/1.1
+} [5 bytes data]
+* TLSv1.3 (OUT), TLS handshake, Client hello (1):
+} [1569 bytes data]
+* SSL Trust Anchors:
+*   CAfile: /etc/ssl/certs/ca-certificates.crt
+*   CApath: /etc/ssl/certs
+{ [5 bytes data]
+* TLSv1.3 (IN), TLS handshake, Server hello (2):
+{ [1210 bytes data]
+* TLSv1.3 (IN), TLS change cipher, Change cipher spec (1):
+{ [1 bytes data]
+* TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8):
+{ [15 bytes data]
+* TLSv1.3 (IN), TLS handshake, Certificate (11):
+{ [3814 bytes data]
+* TLSv1.3 (IN), TLS handshake, CERT verify (15):
+{ [78 bytes data]
+* TLSv1.3 (IN), TLS handshake, Finished (20):
+{ [52 bytes data]
+* TLSv1.3 (OUT), TLS change cipher, Change cipher spec (1):
+} [1 bytes data]
+* TLSv1.3 (OUT), TLS handshake, Finished (20):
+} [52 bytes data]
+* SSL connection using TLSv1.3 / TLS_AES_256_GCM_SHA384 / X25519MLKEM768 / id-ecPublicKey
+* ALPN: server accepted h2
+* Server certificate:
+*   subject: CN=www.google.com
+*   start date: Apr  8 05:20:28 2026 GMT
+*   expire date: Jul  1 05:20:27 2026 GMT
+*   issuer: C=US; O=Google Trust Services; CN=WR2
+*   Certificate level 0: Public key type EC/prime256v1 (256/128 Bits/secBits), signed using sha256WithRSAEncryption
+ubuntu@ip-172-31-39-203:~$ openssl s_client -connect google.com:443 2>/dev/null | openssl x509 -noout -text | grep -E 'Subject|Issuer|Not After'
+        Issuer: C=US, O=Google Trust Services, CN=WR2
+            Not After : Jul  1 05:17:20 2026 GMT
+        Subject: CN=*.google.com
+        Subject Public Key Info:
+            X509v3 Subject Key Identifier:
+                CA Issuers - URI:http://i.pki.goog/wr2.crt
+            X509v3 Subject Alternative Name:
